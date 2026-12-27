@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Adesh Zambare 👋
 
-<!--
-**adeshzambare/adeshzambare** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Software Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub Profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+- 🎓 Diploma Student
+- 🌱 Learning Java and Programming
+- 💻 Interested in Software Development
+- 🚀 Building my coding skills step by step
+- 📍 Maharashtra, India
+
+## 🛠️ Skills & Technologies
+- Java (Learning)
+- Git & GitHub (Learning)
+- Programming Fundamentals
+
+## 🎯 Goals
+- Improve my coding skills
+- Build real-world projects
+- Learn new technologies
+- Become a Software Developer
+
+## 📂 My Projects
+Coming Soon...
+
+## 🤝 Connect With Me
+- GitHub: https://github.com/adeshzambare
+
+---
+⭐ Thanks for visiting my profile!
